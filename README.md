@@ -4,7 +4,7 @@
 
 I build things that make complicated questions easier to explore. I graduated from UMBC in Information Systems, and my work combines data analysis, practical tools and interactive visual explanations.
 
-[Explore my portfolio](https://michaelyblackwell-sys.github.io/) · [View my résumé](https://michaelyblackwell-sys.github.io/Michael_Blackwell_Resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/michael-blackwell-umbc)
+[Explore my portfolio](https://michaelyblackwell-sys.github.io/) · [View my resume](https://michaelyblackwell-sys.github.io/Michael_Blackwell_Resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/michael-blackwell-umbc)
 
 ![Illustration of a data grid becoming a chart and a comic book, connected by a single gold point.](assets/profile.svg)
 
