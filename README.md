@@ -6,7 +6,7 @@ I build things that make complicated questions easier to explore. I graduated fr
 
 [Explore my portfolio](https://michaelyblackwell-sys.github.io/) · [View my resume](https://michaelyblackwell-sys.github.io/Michael_Blackwell_Resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/michael-blackwell-umbc)
 
-![Illustration of a data grid becoming a chart and a comic book, connected by a single gold point.](assets/profile.svg)
+[![Three illustrations from the portfolio: a dotted Maryland map, Clean Room’s 37 fictional records and the escaping red One Too Many token.](assets/profile.svg)](https://michaelyblackwell-sys.github.io/)
 
 ## Questions I have worked on
 
