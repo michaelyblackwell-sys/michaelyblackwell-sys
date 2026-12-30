@@ -29,3 +29,9 @@ I build things that make complicated questions easier to explore. I graduated fr
 - **Build:** JavaScript, HTML, CSS, Git
 
 I care about making work understandable, reproducible and enjoyable to use.
+
+## Behind the projects
+
+Meet Soup, my unofficial creative partner. Soup doesn't contribute much code, but the moral support is appreciated.
+
+<p><img src="assets/Soup.jpg" alt="Soup, a tabby cat with a blue collar, looking up at the camera." width="208" /> <img src="assets/Michael_and_Soup.jpg" alt="Michael and Soup, who is perched on Michael’s shoulder." width="208" /></p>
