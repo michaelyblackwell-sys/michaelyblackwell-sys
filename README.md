@@ -8,19 +8,29 @@ I build things that make complicated questions easier to explore. I graduated fr
 
 [![Three illustrations from the portfolio: a dotted Maryland map, Clean Room’s 37 fictional records and the escaping red One Too Many token.](assets/profile.svg)](https://michaelyblackwell.com/)
 
-## Questions I have worked on
+## Selected work
 
-### What does the data tell us?
+### Business systems and data quality
 
-- [**Maryland Rent vs. Pay**](https://github.com/michaelyblackwell-sys/maryland-rent-vs-pay): compare local rents and wages to explore housing affordability. [Interactive map](https://michaelyblackwell.com/rent-vs-pay.html)
-- [**Medicare Part D Drug Spending**](https://github.com/michaelyblackwell-sys/medicare-part-d-drug-spending): examine the changes behind prescription drug spending. [Interactive analysis](https://michaelyblackwell.com/medicare-part-d.html)
-- [**Maryland Medicaid Eligibility**](https://github.com/michaelyblackwell-sys/maryland-medicaid-eligibility): explore enrollment changes across Maryland and nearby jurisdictions. [Interactive analysis](https://michaelyblackwell.com/medicaid.html)
+- [**Clean Room**](https://michaelyblackwell.com/clean-room/): four local-first data quality workflows for inspection, reconciliation, privacy-risk review and redaction. The public sample flags 19 of 37 fictional rows; the private full edition passes 39 automated tests.
+- [**Same Page**](https://michaelyblackwell.com/same-page/): reconcile two actual NIST control catalogs, inspect literal changes, record decisions and review evidence. No automated compliance certification.
+- [**Dry Run**](https://michaelyblackwell.com/dry-run/): preview a hypothetical batch update using public NYC service requests; identify excluded and blocked records and export rollback preconditions.
+- [**Ripple**](https://michaelyblackwell.com/ripple/): use a real npm dependency lockfile to trace mapped paths and review potential change impact.
+- [**The Handoff**](https://michaelyblackwell.com/handoff/): inspect a local project and produce a reviewed, portable developer handoff. [Source and tests](https://github.com/michaelyblackwell-sys/the-handoff).
 
-### How do we turn insight into something useful?
+### Analytics and decision support
 
-- [**AI Rollout Change Plan**](https://github.com/michaelyblackwell-sys/ai-rollout-change-plan): a fictional company case study in adoption, training and measurement. [Interactive case study](https://michaelyblackwell.com/ai-rollout.html)
-- [**Dummy Book**](https://github.com/michaelyblackwell-sys/dummy-book): an offline comic-writing tool that turns a script into a page-by-page preview and checks whether reveals land on page turns. [Try Dummy Book](https://michaelyblackwell.com/book/)
-- [**Creative experiments**](https://github.com/michaelyblackwell-sys/fun-builds): interactive ideas at the intersection of language, storytelling and design.
+- [**Maryland Rent vs. Pay**](https://michaelyblackwell.com/rent-vs-pay.html): SQL and Python model 24 jurisdictions; only four meet a 30% take-home-pay rent threshold at estimated entry-level pay. [Data, method and query outputs](https://github.com/michaelyblackwell-sys/maryland-rent-vs-pay).
+- [**Medicare Part D Drug Spending**](https://michaelyblackwell.com/medicare-part-d.html): gross spending grew 49% between 2020 and 2024; analyze volume and price drivers. [Data and method](https://github.com/michaelyblackwell-sys/medicare-part-d-drug-spending).
+- [**Maryland Medicaid Eligibility**](https://michaelyblackwell.com/medicaid.html): analyze coverage and reporting comparability across seven jurisdictions. [Data and method](https://github.com/michaelyblackwell-sys/maryland-medicaid-eligibility).
+- [**AI Rollout Change Plan**](https://michaelyblackwell.com/ai-rollout.html): four fictional adoption cohorts, training, compliance gates and support-capacity modeling. [Case study and sources](https://github.com/michaelyblackwell-sys/ai-rollout-change-plan).
+
+### Interactive engineering
+
+- [**Will It Fit**](https://michaelyblackwell.com/fit/): a sample-based spatial-planning tool with audited nearest-surface distances and wall-aware paths. The public demo engine passed 4,774 geometry assertions. [Reproduce the tests](https://github.com/michaelyblackwell-sys/michaelyblackwell-sys.github.io/blob/main/tests/fit-public.test.cjs).
+- [**Creative coding**](https://michaelyblackwell.com/creative.html): native macOS tools and interactive experiments, including games, writing tools and desktop companions.
+
+Each live project links to its evidence or methodology and identifies whether data and results are observed, synthetic or simulated. Private full editions remain private.
 
 ## My toolkit
 
